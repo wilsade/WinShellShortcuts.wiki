@@ -10,4 +10,4 @@ Neste exemplo, destacam-se duas opções:
   * Fechar endereço dos itens marcados:
     * Apenas o ponteiro da linha 2 (dois) será fechado;
   * Finalizar processos marcados:
-    * Todos os processos **explorer.exe** serão finalizados (process.kill);
+    * Todos os processos **explorer.exe** serão finalizados;
