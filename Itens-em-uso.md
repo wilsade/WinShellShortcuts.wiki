@@ -6,6 +6,8 @@ Ao verificar o uso de alguma pasta ou arquivo (**item**)...
 Veja um exemplo:
 ![Exemplo](https://i.imgur.com/fIAZVQP.png)
 
-Neste exemplo, caso seja selecionada a opção:
-  * Fechar endereço dos itens marcados;
-Apenas o ponteiro da linha 2 (dois) será fechado.
+Neste exemplo, destacam-se duas opções:
+  * Fechar endereço dos itens marcados:
+    * Apenas o ponteiro da linha 2 (dois) será fechado;
+  * Finalizar processos marcados:
+    * Todos os processos **explorer.exe** serão finalizados (process.kill);
