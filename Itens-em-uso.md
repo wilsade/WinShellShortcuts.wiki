@@ -15,4 +15,4 @@ Neste exemplo, destacam-se duas opções:
 ### Observações
 * A verificação do uso é feita **localmente**;
 * Fechar o uso pode não funcionar em todos os casos;
-* O fechamento é feito pelo [handle.exe](https://docs.microsoft.com/en-us/sysinternals/downloads/handle);
+* O fechamento do endereço é feito pelo [handle.exe](https://docs.microsoft.com/en-us/sysinternals/downloads/handle);
