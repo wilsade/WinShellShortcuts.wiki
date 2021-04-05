@@ -13,5 +13,6 @@ Neste exemplo, destacam-se duas opções:
     * Todos os processos **explorer.exe** serão finalizados;
 
 ### Observações
+* A verificação do uso é feita **localmente**;
 * Fechar o uso pode não funcionar em todos os casos;
 * O fechamento é feito pelo [handle.exe](https://docs.microsoft.com/en-us/sysinternals/downloads/handle);
