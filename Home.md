@@ -9,3 +9,5 @@ Pequena interface para criação de um menu no Windows Explorer com as seguintes
 * Abrir o prompt de comando;
 * Abrir o prompt de comando de administrador;
 * Exclusão de pasta;
+
+Clique [aqui](https://github.com/wilsade/WinShellShortcuts/wiki/Como-instalar) para instruções de instalação.
