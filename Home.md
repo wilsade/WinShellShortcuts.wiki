@@ -1,6 +1,6 @@
-# WinShellShortcuts
+# WSPack - WinShellShortcuts
 
-Adicionar um menu no Windows Explorer com as seguintes funcionalidades:
+Pequena interface para criação de um menu no Windows Explorer com as seguintes funcionalidades:
 
 * Copiar nome da pasta;
 * Copiar nome do arquivo;
@@ -8,3 +8,4 @@ Adicionar um menu no Windows Explorer com as seguintes funcionalidades:
 * Verificar uso da pasta ou arquivo;
 * Abrir o prompt de comando;
 * Abrir o prompt de comando de administrador;
+* Exclusão de pasta;
