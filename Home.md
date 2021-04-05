@@ -12,7 +12,7 @@ Pequena interface para criação de um [menu](https://github.com/wilsade/WinShel
     * (operação sujeita a _delay_ caso muitos itens estejam selecionados); 
 * **Verificar uso da pasta ou arquivo**:
   * handle.exe é executado com privilégios de Adm;
-  * É aberta uma tela com os itens em uso.
+  * É aberta [uma tela](https://github.com/wilsade/WinShellShortcuts/wiki/Itens-em-uso) com os itens em uso.
     * É possível fechar pontualmente o item em uso; ou
     * Fechar o programa que está usando o arquivo/pasta;
 * **Abrir o prompt de comando**:
