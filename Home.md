@@ -1,6 +1,6 @@
 # WSPack - WinShellShortcuts
 
-Pequena interface para criação de um menu no Windows Explorer com as seguintes funcionalidades:
+Pequena interface para criação de um [menu](https://github.com/wilsade/WinShellShortcuts/wiki/Menu-no-Windows-Explorer) no Windows Explorer com as seguintes funcionalidades:
 
 * Copiar nome da pasta;
 * Copiar nome do arquivo;
