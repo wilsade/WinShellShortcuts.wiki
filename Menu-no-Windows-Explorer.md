@@ -7,6 +7,8 @@ O menu é registrado no Windows nos seguintes contextos:
 
 ![Diretorio](https://i.imgur.com/lvHUNvf.png)
 ***
+## 2. Diretório _Background_;
+**Clicar com o botão direito na área branca de alguma pasta**
 
-* Diretório _background_;
+![DiretorioBack](https://i.imgur.com/aI0q7Vp.png)
 * Arquivo;
