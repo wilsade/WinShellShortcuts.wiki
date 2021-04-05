@@ -11,4 +11,9 @@ O menu é registrado no Windows nos seguintes contextos:
 **Clicar com o botão direito na área branca de alguma pasta**
 
 ![DiretorioBack](https://i.imgur.com/aI0q7Vp.png)
-* Arquivo;
+
+***
+## 3. Arquivo
+**Clicar com o botão direito em um ou mais arquivos selecionados**
+
+![Arquivo](https://i.imgur.com/QjpkSur.png)
